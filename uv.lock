@@ -32,7 +32,7 @@ wheels = [
 
 [[package]]
 name = "arrowspace"
-version = "0.30.0"
+version = "0.31.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
@@ -40,30 +40,28 @@ dependencies = [
     { name = "pyarrow" },
     { name = "scikit-learn" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ea/00/d6a945e2ae3f080380ed7ceb08b16432ed941805ebe3166c8d96f852a9fb/arrowspace-0.30.0.tar.gz", hash = "sha256:d39bcb66074b7602a0849e87ff358b16b1ebc6f147e72eb49634248aa1e54f3a", size = 18672961, upload-time = "2026-10-15T18:52:22.908Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9d/02/960e082c86d1ed53a2611f3a817ad93c68a445e1d55bceb07cc74ad949d1/arrowspace-0.31.0.tar.gz", hash = "sha256:72b5db994c8c3a48f9b311619f99d7dd8a4dc60efa06127c88e51303fcfbc192", size = 18672990, upload-time = "2026-12-08T17:28:10.927Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ac/cb/c459ad02f95942a6bbf87399e7a841cf4b96962a8c9d613eea1d352ac7d8/arrowspace-0.30.0-cp312-cp312-macosx_10_12_x86_64.whl", hash = "sha256:162567bda21c5fe0b8add84ee92f74d449c744400c10b07954cb47698866a570", size = 3632950, upload-time = "2026-10-15T18:51:48.47Z" },
-    { url = "https://files.pythonhosted.org/packages/40/86/f9e917bfd05b8902f2024b35c669f036c4c688a5b96a914c26884f9e96e9/arrowspace-0.30.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:038c5dbddcfe1b14dba79c095848f853dbe3935394f3b85a4aa5cff647c62389", size = 3388712, upload-time = "2026-10-15T18:51:50.482Z" },
-    { url = "https://files.pythonhosted.org/packages/5c/62/8b6e27e7f534de2e735cf084340fd499f645850c3022e50312bf1a53c767/arrowspace-0.30.0-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:3e3af9e29ae1a5ca122a7bdb2451d4d089b529db1eaff350339b6e4bcc0acf28", size = 3587885, upload-time = "2026-10-15T18:51:52.289Z" },
-    { url = "https://files.pythonhosted.org/packages/41/c9/e8f6084ed5655e2186f7fcd2d680f4a5a547dc35fa973cb5ee73d16c910b/arrowspace-0.30.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:29345e1d7e6f71ee69b314bd3da9ca1d3b2a670f65a364f34b1c873d88c10f23", size = 3792287, upload-time = "2026-10-15T18:51:54.059Z" },
-    { url = "https://files.pythonhosted.org/packages/9e/1e/a16a4033ec2ad91838d463debfc34564e06178ca32c4425a31797c69538e/arrowspace-0.30.0-cp312-cp312-win_amd64.whl", hash = "sha256:ab14797d8c7ce1732368801654e3c55939e0ce52adae63b79676d9734c649d96", size = 3805881, upload-time = "2026-10-15T18:51:55.841Z" },
-    { url = "https://files.pythonhosted.org/packages/8f/8f/dc7f51c5beb858b36a44424ec108c48968422edd68d51a0ea2c44fdf2819/arrowspace-0.30.0-cp313-cp313-macosx_10_12_x86_64.whl", hash = "sha256:e21f5ca3f8932aaaa088a82dbe0d18802c17080a72817289245a1610fb0106c3", size = 3634375, upload-time = "2026-10-15T18:51:57.656Z" },
-    { url = "https://files.pythonhosted.org/packages/ca/24/5a745cb03c7338af5ce0a1858dfdd0ef62fe39c53e0cad47757d247c6f8f/arrowspace-0.30.0-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:1c6172b83cf31405e4072d4e1e45ac4db877706fa99e884b1e95bdb2a8d8233e", size = 3389373, upload-time = "2026-10-15T18:51:59.643Z" },
-    { url = "https://files.pythonhosted.org/packages/2d/bf/032da67b65f4a23893fb3a54a3c24d3378c85b959b62c68284bd39986857/arrowspace-0.30.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:d0b43ce8a3456f8b8661da46284f850950bea70106476c3afd4e3474d00d4e8d", size = 3589339, upload-time = "2026-10-15T18:52:01.762Z" },
-    { url = "https://files.pythonhosted.org/packages/42/7e/61485c5b41c384637f46b230e08f6f20458e9a14353ec01cdd881fe6ee04/arrowspace-0.30.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:5c636dbd94d2f31979eae6cfedfdafd4b18c1814ceaa247cd812e6ba3f01cb37", size = 3793151, upload-time = "2026-10-15T18:52:03.916Z" },
-    { url = "https://files.pythonhosted.org/packages/98/06/6dd4849f722e9272b090687b08133edcd6877370e7459a2f104f76f63df9/arrowspace-0.30.0-cp313-cp313-win_amd64.whl", hash = "sha256:e6746f95702823d1210768029d06ebaa0b737ce98052e8cf98eafefa0fcd5aff", size = 3806454, upload-time = "2026-10-15T18:52:05.927Z" },
-    { url = "https://files.pythonhosted.org/packages/58/85/8bd6f9155b05eb9a9d699a601c3c4af6316d68067566035383f3d8794c42/arrowspace-0.30.0-cp314-cp314-macosx_10_12_x86_64.whl", hash = "sha256:6e60dbbf4fbb8bec08d9f91b76988cb4e1223cd8615e67eb071aaacb8dbf8b4a", size = 3633158, upload-time = "2026-10-15T18:52:08.736Z" },
-    { url = "https://files.pythonhosted.org/packages/ce/aa/60e492698962185cedc71d691f1b9d3a06c565f5e2881725116be11ba23d/arrowspace-0.30.0-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:9daf7ab9bb3afe82dfb90ecaf0e24ba0690a3c2916928f78ef1761272bf59ef5", size = 3389078, upload-time = "2026-10-15T18:52:10.448Z" },
-    { url = "https://files.pythonhosted.org/packages/9e/9d/6a6419a8620c80c1f83a707ec846d4cc921ddf1a9a5526ba6972af78729b/arrowspace-0.30.0-cp314-cp314-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:a65fa4cdfbe353f5fed826f6f70d3cf743e2889e96597bf4714bc17ced5ea2c3", size = 3587848, upload-time = "2026-10-15T18:52:12.424Z" },
-    { url = "https://files.pythonhosted.org/packages/d0/30/30f7208af37fa411ec0f554ea03384f46299acc7b1163b4d874efb654890/arrowspace-0.30.0-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:b2f8d30e681431a6ff901ce02e915631e9e4a1bd1538af800b42dbd2e35bb469", size = 3791504, upload-time = "2026-10-15T18:52:14.267Z" },
-    { url = "https://files.pythonhosted.org/packages/ec/77/49051b827f88da31a5f08e1c0dd71fc783ee1f372d4078be535de770ff6e/arrowspace-0.30.0-cp314-cp314-win_amd64.whl", hash = "sha256:f5d468b025e1b95673ca9c4e28ccaf8efb219350cde2bf4678c5a507a45eb5b5", size = 3805578, upload-time = "2026-10-15T18:52:16.346Z" },
-    { url = "https://files.pythonhosted.org/packages/5a/6c/ca9ca42fb39c5dd881b54eff2c41301f8ca7db105569c31c3f3abb97e76d/arrowspace-0.30.0-cp314-cp314t-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:215a42ef99072d473cd4e31b75e37a0fe5d3f2b9f25310286623932c30ee1ac6", size = 3582761, upload-time = "2026-10-15T18:52:18.218Z" },
-    { url = "https://files.pythonhosted.org/packages/be/a0/c26c1c1a911f2c4feda069ea99cabfa5b71a0e7652b78438c1b64e1ac194/arrowspace-0.30.0-cp314-cp314t-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:b35b06dcf8d5a84224169369f175f83db18654a1cf9cc806b0c7f2e5ace56a60", size = 3788802, upload-time = "2026-10-15T18:52:20.6Z" },
+    { url = "https://files.pythonhosted.org/packages/0a/e7/4e881127fa6cb8a9efb51128e441237c3867764d5eb35578874f5bbf745e/arrowspace-0.31.0-cp312-cp312-macosx_10_12_x86_64.whl", hash = "sha256:876f4270c3909cf1169bd0c9161b0812609c0016120131fa0927352a22551aeb", size = 3645951, upload-time = "2026-12-08T17:27:43.818Z" },
+    { url = "https://files.pythonhosted.org/packages/3c/f1/8123e1379c33dcbebc6555d8be6b7693bc42afc58529001c21f0c7c378d9/arrowspace-0.31.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:4c85dd7993fc454f3f65cbfb9e7b09408721b3907eb9bb71a66e8c9b3ba4ea5a", size = 3388646, upload-time = "2026-12-08T17:27:45.901Z" },
+    { url = "https://files.pythonhosted.org/packages/03/3c/1ad815f76bed09628ab39e0f3510e1c3d6d16715d148a6c0224306da31a4/arrowspace-0.31.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:a5fb9678a7f6de658109a529158707595b6e99d9af24fdf871a0e2f1e005a3bf", size = 3590364, upload-time = "2026-12-08T17:27:47.769Z" },
+    { url = "https://files.pythonhosted.org/packages/33/2b/2c119e394017e91661cbb78218dfbe92a7057638f0698e1f25355cf63750/arrowspace-0.31.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:1fec00f403922f828ac94e7108b829caa4b8d08952ede02a1fa09e0bab0de01e", size = 3788529, upload-time = "2026-12-08T17:27:49.541Z" },
+    { url = "https://files.pythonhosted.org/packages/9b/06/e6de7db8baecaa8e06dacf45a8ea4238cb0ba0d8ef85465d86dcdacaa37b/arrowspace-0.31.0-cp312-cp312-win_amd64.whl", hash = "sha256:bc1548a2a6c532044c10f93f455408170c876ec415db288537a29fe3bdea22d3", size = 3827265, upload-time = "2026-12-08T17:27:51.407Z" },
+    { url = "https://files.pythonhosted.org/packages/9e/83/4358a5389488fe936c0890c37f5b1b27f955507745c17e3bf3af6e08d2a5/arrowspace-0.31.0-cp313-cp313-macosx_10_12_x86_64.whl", hash = "sha256:8720e4f9722b13072ec9a02ff5efcf846d67a01aaeea43321cc21cd13bd0b558", size = 3647234, upload-time = "2026-12-08T17:27:52.991Z" },
+    { url = "https://files.pythonhosted.org/packages/ef/9b/e54a24249148a689f5709cabcb07e24db064cbcd1f0992da9fb7cafa10ef/arrowspace-0.31.0-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:a0349036f0763e02c85abd745a97b40caecf68badd0a119ebf5c3cda9019f65c", size = 3389079, upload-time = "2026-12-08T17:27:54.968Z" },
+    { url = "https://files.pythonhosted.org/packages/2c/66/ecafe1f1723e19c5b0678931b9a7dfc09d4a0dc5d01f821bbd394c0fa1fa/arrowspace-0.31.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:352584c56ae346e801d1701d050c563f59d493cebb8317dff6bcd41e87b83cde", size = 3591580, upload-time = "2026-12-08T17:27:56.651Z" },
+    { url = "https://files.pythonhosted.org/packages/19/7a/028d321a196ed7f272b7c88352bb9d994695597d6b54b4d8bad43be4ff0b/arrowspace-0.31.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:2cf2bf0b9c598882b63a05b2b23a80e8f311da5dabb9ea44c33bbc7746b36fc4", size = 3789612, upload-time = "2026-12-08T17:27:58.34Z" },
+    { url = "https://files.pythonhosted.org/packages/97/bb/53cf7b33c75304c194f1fd0ea5e5e4272361d74bc16375171c32df14980b/arrowspace-0.31.0-cp313-cp313-win_amd64.whl", hash = "sha256:081252773cab04404a6ac247e895facd59061f24bb86b841f7c24f313b517133", size = 3828091, upload-time = "2026-12-08T17:28:00.016Z" },
+    { url = "https://files.pythonhosted.org/packages/2f/cd/159541d5cc6fa5ab1c84d86776da40a799bb16ebe85fdaef1541875b7447/arrowspace-0.31.0-cp314-cp314-macosx_10_12_x86_64.whl", hash = "sha256:c63085f006cf87f52c7745aa5e654d9a42d1ee6296d01bb74345e72130d2ed53", size = 3645415, upload-time = "2026-12-08T17:28:01.667Z" },
+    { url = "https://files.pythonhosted.org/packages/ec/a2/bd15047c27b6be88ce64e4dcffe7a79f1a747577ddededb4b401aeca7fb5/arrowspace-0.31.0-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:2097bc328be28988d2d9a7011855f53b17e516dea60cb46a751213af15fc9968", size = 3388994, upload-time = "2026-12-08T17:28:03.288Z" },
+    { url = "https://files.pythonhosted.org/packages/c5/e2/718bca4a45702ce8bb100ab40bf4ea2e8ee003c613a69dc206e06244e5a3/arrowspace-0.31.0-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:5eb55d281f641191aafc72d83f0f27400864458d26019aa0fbd6940b6d25bd55", size = 3591836, upload-time = "2026-12-08T17:28:05.146Z" },
+    { url = "https://files.pythonhosted.org/packages/76/6f/4c2a0506cbffab80a79cae5e6c3d900b296bc083f511b01c017e350dedb7/arrowspace-0.31.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:9aa5083a1ca2bca64d336e29fcb41ad337b76308c522d117fdcd0cbd9fadd494", size = 3787782, upload-time = "2026-12-08T17:28:07.106Z" },
+    { url = "https://files.pythonhosted.org/packages/e4/82/e702c3b57a6e13c99aa7a5a8b89a162e435175d6de778a60532c6e628e73/arrowspace-0.31.0-cp314-cp314-win_amd64.whl", hash = "sha256:88f3b4dadb7b749fd85385413c0badd1ef33b31b3bf69c1a83616d6e729cf51d", size = 3826997, upload-time = "2026-12-08T17:28:08.774Z" },
 ]
 
 [[package]]
 name = "arrowspace-mcp"
-version = "0.30.0"
+version = "0.31.0"
 source = { editable = "." }
 dependencies = [
     { name = "anyio" },
@@ -103,7 +101,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "anyio" },
-    { name = "arrowspace", specifier = ">=0.30.0" },
+    { name = "arrowspace", specifier = ">=0.31.0" },
     { name = "arrowspace-mcp", extras = ["spectral", "embeddings"], marker = "extra == 'all'" },
     { name = "filelock", specifier = ">=3.20" },
     { name = "httpx", specifier = ">=0.28.1" },

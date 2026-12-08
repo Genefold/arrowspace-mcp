@@ -225,7 +225,7 @@ def build_server(config: ServerConfig | None = None) -> FastMCP:
         n_dims: int,
         target_recall: float | None = None,
     ) -> dict:
-        # Aligned with arrowspace 0.28 builder defaults
+        # Aligned with arrowspace 0.31 builder defaults
         # (arrowspace-skills/skills/scripts/builder.py::suggest_params).
         k = min(max(12, int(n_items / 50)), 25)
         eps = 0.5 if n_dims <= 128 else 1.0 if n_dims <= 768 else 2.0
